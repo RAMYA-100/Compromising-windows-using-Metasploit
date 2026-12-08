@@ -119,7 +119,8 @@ keyscan_start	Begins capturing keys typed in the target. On the Windows target, 
 
 
 
-https://github.com/Ashlinsweety/eth-6/blob/main/image-9.png
+<img width="408" height="362" alt="image" src="https://github.com/user-attachments/assets/c01609c7-1993-4ab7-bfd1-12e0e632eb28" />
+
 keyscan_dump	Shows the keystrokes captured so far
 
 
